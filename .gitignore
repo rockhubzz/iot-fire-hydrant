@@ -1,0 +1,14 @@
+# ── Secrets — NEVER commit ───────────────────────────────────────
+secrets.h
+
+# ── Arduino build artefacts ──────────────────────────────────────
+build/
+*.elf
+*.bin
+*.hex
+*.map
+
+# ── IDE files ────────────────────────────────────────────────────
+.vscode/
+*.swp
+.DS_Store
